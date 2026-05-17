@@ -55,3 +55,6 @@ DSpace source code licensing information available online at:
  - http://www.dspace.org/license/
 
 Copyright (c) 2002-2013, DuraSpace.  All rights reserved.
+
+## Infrastructure as Code
+Deployment infrastructure is defined as code in the iac/ directory.
